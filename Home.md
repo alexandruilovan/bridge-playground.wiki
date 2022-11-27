@@ -1,0 +1,1 @@
+Source article can be found [here](https://medium.com/salt-pepper/split-a-large-class-into-two-separate-hierarchies-2bbb315f1b5d)
